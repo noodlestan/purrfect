@@ -1,5 +1,5 @@
 {
-  "name": "purrfect",
+  "name": "noodlestan/purrfect",
   "version": "0.0.11",
   "description": "Collection of composable tools and abstractions for building metadata extraction pipelines, aggregations, indexes, visualizations, and metadata endpoints.",
   "keywords": [
