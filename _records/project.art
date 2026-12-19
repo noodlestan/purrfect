@@ -1,0 +1,33 @@
+# Module
+
+## Project: Purrfect
+
+**Purpose:** Host and manage the Purrfect project roadmap, and docs and demo applications.
+
+**Description:** Monorepo containing the Purrfect coordination roadmap, docs and demo applications, and shared tooling.
+
+**Owner:** Project: Noodlestan Management
+
+**Author:** Noodlestan Collective
+
+**Repository:** Repository: Purrfect
+
+**Code:** https://github.com/noodlestan/purrfect
+
+**Resources:**
+
+- WIP
+
+**Keywords:**
+
+- metadata
+- extraction
+- visualization
+- aggregation
+- indexing
+
+**Private:** `false`
+
+**Management:** Uses Workflow: Roadmapping to host and manage the project roadmap, docs and demo applications.
+
+**License:** License: Noodlestan 2026 MIT
