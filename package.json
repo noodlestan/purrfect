@@ -83,6 +83,7 @@
     "eslint": "8.57.1",
     "lefthook": "2.2.2",
     "prettier": "3.9.10",
-    "turbo": "2.11.10"
+    "turbo": "2.11.10",
+    "typescript": "5.9.3"
   }
 }
