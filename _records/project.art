@@ -2,9 +2,9 @@
 
 ## Project: Purrfect
 
-**Purpose:** Coordinate the Purrfect projects and host their roadmap, documentation and demo applications.
+**Purpose:** Coordinate Purrfect projects, roadmap, docs and demos.
 
-**Description:** Monorepo containing the Purrfect coordination roadmap, docs and demo applications, and shared tooling.
+**Description:** Collection of composable tools and abstractions for building metadata extraction pipelines, aggregations, indexes, visualizations, and metadata endpoints.
 
 **Owner:** Project: Noodlestan Management
 
