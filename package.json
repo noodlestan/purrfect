@@ -16,6 +16,32 @@
     "url": "https://github.com/noodlestan/purrfect.git"
   },
   "private": true,
+  "artDependencies": [
+    {
+      "type": "implementation",
+      "repository": "noodlestan/purrception",
+      "url": "https://github.com/noodlestan/purrception.git",
+      "roles": [
+        "primary"
+      ]
+    },
+    {
+      "type": "implementation",
+      "repository": "noodlestan/purrpose",
+      "url": "https://github.com/noodlestan/purrpose.git",
+      "roles": [
+        "primary"
+      ]
+    },
+    {
+      "type": "implementation",
+      "repository": "noodlestan/purrtrait",
+      "url": "https://github.com/noodlestan/purrtrait.git",
+      "roles": [
+        "primary"
+      ]
+    }
+  ],
   "engines": {
     "node": "^24.0.0",
     "npm": "^11.12.1"
