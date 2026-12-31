@@ -20,6 +20,7 @@ Collection of composable tools and abstractions for building metadata extraction
 - **$** `npm run turbo test` — Run tests in all packages.
 - **$** `npm run turbo lint` — Lint all packages (Prettier + ESLint).
 - **$** `npm run ci` — Run all CI scripts in all packages.
+- **$** `npm run peer:check` — Enforce Noodlestan Commons conventions.
 
 ## License
 
